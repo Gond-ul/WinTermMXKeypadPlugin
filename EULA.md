@@ -59,4 +59,4 @@ it. This agreement ends if you do not comply with it.
 
 ## 8. Contact
 
-Questions and support: https://github.com/Gond-ul/WinTermLogiMXKeypadPlugin/issues
+Questions and support: https://github.com/Gond-ul/WinTermMXKeypadPlugin/issues

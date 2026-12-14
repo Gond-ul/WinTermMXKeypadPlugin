@@ -14,8 +14,8 @@ the [Plugin Approval Guidelines](https://logitech.github.io/actions-sdk-docs/plu
 - Icon: `src/package/metadata/Icon256x256.png`, 256x256 PNG, transparent outside the centred 192x192
   area, original artwork (`assets/winterm-icon.svg`).
 - License: MIT (`LICENSE`). Developer EULA: `EULA.md`.
-- Support: https://github.com/Gond-ul/WinTermLogiMXKeypadPlugin/issues
-- Home page: https://github.com/Gond-ul/WinTermLogiMXKeypadPlugin
+- Support: https://github.com/Gond-ul/WinTermMXKeypadPlugin/issues
+- Home page: https://github.com/Gond-ul/WinTermMXKeypadPlugin
 
 ## Short description (104 of 120 characters)
 

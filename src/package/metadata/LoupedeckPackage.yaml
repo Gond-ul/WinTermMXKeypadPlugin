@@ -12,8 +12,8 @@ version: 1.0.0
 author: Gondul
 copyright: Copyright © 2026 Gondul. MIT License.
 pluginFolderWin: bin
-homePageUrl: https://github.com/Gond-ul/WinTermLogiMXKeypadPlugin
-supportPageUrl: https://github.com/Gond-ul/WinTermLogiMXKeypadPlugin/issues
+homePageUrl: https://github.com/Gond-ul/WinTermMXKeypadPlugin
+supportPageUrl: https://github.com/Gond-ul/WinTermMXKeypadPlugin/issues
 # Keys draw their own name into their artwork; metadata/DefaultIconTemplate.ict gives the whole key to
 # the image and hides the host's text item, so the name is not written a second time. These colours must
 # match the .ict (the .ict wins): black behind keys; 0x01000000 (alpha 1, so it counts as a valid colour but
