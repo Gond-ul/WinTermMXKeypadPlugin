@@ -9,8 +9,8 @@ picker, effort, plus keys for a new terminal tab, window or pane.
 This is the Windows Terminal port of [GhostRex](https://github.com/Gond-ul/GhostRexLogiMXKeypadPlugin),
 which does the same for the Rex terminal on macOS. See [What changed from GhostRex](#what-changed-from-ghostrex).
 
-Requirements: Windows 10 or 11, an MX Creative Keypad with Logi Options+,
-[Windows Terminal](https://aka.ms/terminal), and Claude Code for the Claude features.
+Requirements: Windows 11 (Windows 10 should work but has not been tried), an MX Creative Keypad with
+Logi Options+, [Windows Terminal](https://aka.ms/terminal), and Claude Code for the Claude features.
 
 ## Install
 
@@ -115,17 +115,20 @@ helper; listing the panes about 70 ms, in the background; the hook adds about 55
 
 ### Checked, and not yet checked
 
-Checked on Windows 11 with Windows Terminal 1.25 and Claude Code 2.1: the pane list (also for a window
-on another virtual desktop); keys into a tab that is not selected and a window that is not in front
-(Enter, Esc, arrows, Tab, Shift+Tab, Space, Backspace, Shift+↑/↓, Alt+P, Ctrl+C, Ctrl+L, letters and
-digits); Ctrl+C stopping a running program; the model picker; effort up and down; a permission prompt
-from request to approval; all hook states; bringing a tab to the front, also with another program in
-front and with tabs that share a title; new tab, window and pane.
+On one PC (Windows 11, Windows Terminal 1.25, Claude Code 2.1), so far:
 
-Not yet checked: **hold to talk** with a microphone (the helper holds Space as a steady stream of
-repeats, 50 a second, which is how Claude Code recognises a held key; that stream was checked, the
-dictation itself was not); raising a classic console window (one that is not in Windows Terminal);
-sessions in the VS Code terminal.
+- **From the keypad:** the tab keys with their names, icons and states, and pressing a tab's key to
+  bring its window to the front.
+- **By running `wtdeck.exe` by hand** (the same commands the keys run): the pane list, also for a
+  window on another virtual desktop; keys into a tab that is not selected and a window that is not in
+  front (Enter, Esc, arrows, Tab, Shift+Tab, Space, Backspace, Shift+↑/↓, Alt+P, Ctrl+C, Ctrl+L,
+  letters and digits); Ctrl+C stopping a running program; the model picker and effort up and down in a
+  real Claude Code session; a permission prompt from request to approval; every hook state; selecting
+  a tab, also with another program in front and with tabs that share a title; new tab, window and pane.
+- **Not yet:** the keys of a tab's page pressed on the keypad itself; **hold to talk** with a
+  microphone (the helper holds Space as a steady stream of repeats, 50 a second, which is how Claude
+  Code recognises a held key; that stream was checked, the dictation was not); raising a classic
+  console window (one that is not in Windows Terminal); sessions in the VS Code terminal; Windows 10.
 
 ## Limits
 

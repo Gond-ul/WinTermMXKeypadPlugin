@@ -5,7 +5,7 @@ description: |
   Every Windows Terminal tab on your MX Creative Keypad, with Claude Code sessions colored by what they
   need from you: red for a permission prompt, purple for your turn, orange while working. Open a tab to
   hold to dictate, press Enter, Esc and the arrows, open the model picker and change effort, or open a
-  new terminal tab, window or pane. Needs Windows 10 or 11 and Windows Terminal; Claude Code session
+  new terminal tab, window or pane. Needs Windows Terminal (made for Windows 11); Claude Code session
   states need the small hook from the project page.
 pluginFileName: WinTermPlugin.dll
 version: 1.0.0

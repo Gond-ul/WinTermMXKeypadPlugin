@@ -21,13 +21,13 @@ the [Plugin Approval Guidelines](https://logitech.github.io/actions-sdk-docs/plu
 
 Every Windows Terminal tab on your keypad, with Claude Code sessions glowing by what they need from you.
 
-## Long description (481 of 500 characters)
+## Long description (475 of 500 characters)
 
-WinTerm puts every Windows Terminal tab on your MX Creative Keypad. Claude Code sessions glow red when a permission prompt waits, purple when it is your turn and orange while working. Press a key to jump to that tab and open its controls: hold to dictate, Enter, Esc, arrows, model picker and effort. More keys open a new terminal tab, window or pane. Requires Windows 10 or 11, Windows Terminal and Claude Code. Live Claude states need the free WinTerm hook from the project page.
+WinTerm puts every Windows Terminal tab on your MX Creative Keypad. Claude Code sessions glow red when a permission prompt waits, purple when it is your turn and orange while working. Press a key to jump to that tab and open its controls: hold to dictate, Enter, Esc, arrows, model picker and effort. More keys open a new terminal tab, window or pane. Requires Windows 11, Windows Terminal and Claude Code. Live Claude states need the free WinTerm hook from the project page.
 
 ## Prerequisites and FAQ
 
-**What do I need?** A Windows 10 or 11 PC, an MX Creative Keypad with Logi Options+, Windows Terminal,
+**What do I need?** A Windows 11 PC (Windows 10 is untried), an MX Creative Keypad with Logi Options+, Windows Terminal,
 and Claude Code for the Claude features. Plain tabs (shells, dev servers) work without Claude Code.
 
 **How do I set it up?** Install WinTerm, then in Logi Options+ drag "Terminal tab 1" to "Terminal tab 9"
@@ -57,7 +57,8 @@ program, so they are not shown.
 
 ## Before submitting
 
-- Try hold to talk with a microphone (see "Checked, and not yet checked" in the README).
+- Work through the "Not yet" list under "Checked, and not yet checked" in the README: the page keys
+  pressed on the keypad, and hold to talk with a microphone.
 
 ## Declarations
 
