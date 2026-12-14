@@ -60,7 +60,19 @@ namespace Loupedeck.WinTermPlugin
             }
         }
 
-        private void RepaintTile() => this.Plugin?.OnActionImageChanged(this.Name, null, true);
+        // A folder's own key is the host's "#DynamicFolder" action with the folder's name as its
+        // parameter; on Windows the host only redraws it when told under that name (the folder's plain
+        // name is kept for hosts that listen to it).
+        private void RepaintTile()
+        {
+            var plugin = this.Plugin;
+            if (plugin == null)
+            {
+                return;
+            }
+            plugin.OnActionImageChanged("#DynamicFolder", this.Name, false);
+            plugin.OnActionImageChanged(this.Name, null, true);
+        }
 
         public override Boolean Activate()
         {
@@ -70,6 +82,12 @@ namespace Loupedeck.WinTermPlugin
             if (this._sessionId != null)
             {
                 Actions.Run(null, "focus", this._sessionId);    // bring its terminal tab to the front
+            }
+            // The host keeps the page's key images from the last time it was open, which may have been
+            // for another session (or none): draw them for this one.
+            foreach (var k in KeyNames)
+            {
+                this.CommandImageChanged(k);
             }
             return true;
         }
