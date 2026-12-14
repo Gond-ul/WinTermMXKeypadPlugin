@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".vscode/launch.json" />
+    <File Path=".vscode/tasks.json" />
+  </Folder>
+  <Project Path="src/WinTermPlugin.csproj" />
+  <Project Path="helper/wtdeck.csproj" />
+</Solution>

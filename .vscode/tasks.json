@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build (Debug)",
+      "type": "shell",
+      "command": "dotnet build src/WinTermPlugin.csproj -c Debug",
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Build (Release)",
+      "type": "shell",
+      "command": "dotnet build src/WinTermPlugin.csproj -c Release -p:LinkPlugin=false",
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Package Plugin",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File marketplace/build-package.ps1",
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "Install Hook",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File termdeck/install.ps1 -Register",
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "Uninstall Plugin",
+      "type": "shell",
+      "command": "logiplugintool uninstall WinTerm",
+      "group": "none",
+      "problemMatcher": []
+    }
+  ]
+}

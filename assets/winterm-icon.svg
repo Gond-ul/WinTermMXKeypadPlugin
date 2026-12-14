@@ -1,0 +1,26 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='256' height='256' viewBox='0 0 256 256'>
+<!-- WinTerm: a neon terminal window with three tabs (one lit) and a prompt. Original artwork, paths only. -->
+<defs>
+  <linearGradient id='neon' x1='0.15' y1='0' x2='0.85' y2='1'>
+    <stop offset='0' stop-color='#F58C19'/><stop offset='0.5' stop-color='#E8455A'/><stop offset='1' stop-color='#9650E6'/>
+  </linearGradient>
+  <linearGradient id='fill' x1='0' y1='0' x2='0' y2='1'>
+    <stop offset='0' stop-color='#22202C'/><stop offset='1' stop-color='#0D0C12'/>
+  </linearGradient>
+  <filter id='wide' x='-40%' y='-40%' width='180%' height='180%'><feGaussianBlur stdDeviation='7'/></filter>
+  <filter id='soft' x='-40%' y='-40%' width='180%' height='180%'><feGaussianBlur stdDeviation='2.4'/></filter>
+  <filter id='face' x='-40%' y='-40%' width='180%' height='180%'><feGaussianBlur stdDeviation='3.4'/></filter>
+</defs>
+<g fill='none' stroke='url(#neon)' stroke-linejoin='round'>
+  <path d='M52 78 H204 A14 14 0 0 1 218 92 V184 A14 14 0 0 1 204 198 H52 A14 14 0 0 1 38 184 V92 A14 14 0 0 1 52 78 Z' stroke-width='12' filter='url(#wide)' opacity='0.8'/>
+  <path d='M54 78 V66 A8 8 0 0 1 62 58 H96 A8 8 0 0 1 104 66 V78' stroke-width='10' filter='url(#wide)' opacity='0.75'/>
+</g>
+<path d='M110 78 V68 A7 7 0 0 1 117 61 H147 A7 7 0 0 1 154 68 V78 M160 78 V68 A7 7 0 0 1 167 61 H197 A7 7 0 0 1 204 68 V78' fill='none' stroke='url(#neon)' stroke-width='4' stroke-linejoin='round' opacity='0.6'/>
+<path d='M54 80 V66 A8 8 0 0 1 62 58 H96 A8 8 0 0 1 104 66 V80 Z' fill='url(#neon)'/>
+<path d='M52 78 H204 A14 14 0 0 1 218 92 V184 A14 14 0 0 1 204 198 H52 A14 14 0 0 1 38 184 V92 A14 14 0 0 1 52 78 Z' fill='url(#fill)' stroke='url(#neon)' stroke-width='8' stroke-linejoin='round' filter='url(#soft)' opacity='0.9'/>
+<path d='M52 78 H204 A14 14 0 0 1 218 92 V184 A14 14 0 0 1 204 198 H52 A14 14 0 0 1 38 184 V92 A14 14 0 0 1 52 78 Z' fill='url(#fill)' stroke='url(#neon)' stroke-width='5' stroke-linejoin='round'/>
+<g fill='none' stroke-linecap='round' stroke-linejoin='round'>
+  <path d='M70 112 L102 138 L70 164 M118 166 H164' stroke='#FFD9C2' stroke-width='15' filter='url(#face)' opacity='0.55'/>
+  <path d='M70 112 L102 138 L70 164 M118 166 H164' stroke='#F6F3FA' stroke-width='11'/>
+</g>
+</svg>
